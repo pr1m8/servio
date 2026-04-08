@@ -1,0 +1,4504 @@
+{
+  "requests": [
+    {
+      "request_id": "req-8-0",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 273.67,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "42dbee86eb15e7ea"
+    },
+    {
+      "request_id": "req-8-1",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 163.53,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "ff6d3274998ec7c6"
+    },
+    {
+      "request_id": "req-8-2",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 228.79,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "740bbcc7c1d1976c"
+    },
+    {
+      "request_id": "req-8-3",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 30.02,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "5e9527195c6f46e5"
+    },
+    {
+      "request_id": "req-8-4",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 231.25,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "f504e116f44b45e9"
+    },
+    {
+      "request_id": "req-8-5",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 392.31,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "71fae6e9a82f5be9"
+    },
+    {
+      "request_id": "req-8-6",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 383.17,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "ef115210c5e76c7d"
+    },
+    {
+      "request_id": "req-8-7",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 191.2,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "d08b5999e9590aba"
+    },
+    {
+      "request_id": "req-8-8",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 330.15,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "2f99102ced6b5064"
+    },
+    {
+      "request_id": "req-8-9",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 308.35,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "c449168f3b4feed0"
+    },
+    {
+      "request_id": "req-8-10",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 167.84,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "1676c429e10fc75e"
+    },
+    {
+      "request_id": "req-8-11",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 325.16,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "1ccd34188d4129d8"
+    },
+    {
+      "request_id": "req-8-12",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 321.67,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "301227822c212f25"
+    },
+    {
+      "request_id": "req-8-13",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 13.58,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "839772251d73b89f"
+    },
+    {
+      "request_id": "req-8-14",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 151.76,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "080e59b87fe82f87"
+    },
+    {
+      "request_id": "req-8-15",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 384.8,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "0847efbde830a404"
+    },
+    {
+      "request_id": "req-8-16",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 383.57,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "229c65f57217f060"
+    },
+    {
+      "request_id": "req-8-17",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 287.06,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "9b666beb10b410ce"
+    },
+    {
+      "request_id": "req-8-18",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 340.35,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "76847bec5d0bc408"
+    },
+    {
+      "request_id": "req-8-19",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 200.53,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "fb2642e8c37bb73f"
+    },
+    {
+      "request_id": "req-8-20",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 305.38,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "4a4b1acb0465310b"
+    },
+    {
+      "request_id": "req-8-21",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 21.22,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "fb56441a6c89e2d9"
+    },
+    {
+      "request_id": "req-8-22",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 410.4,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "922d9aaadbe86319"
+    },
+    {
+      "request_id": "req-8-23",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 190.43,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "7fa4e770c84cfa0b"
+    },
+    {
+      "request_id": "req-8-24",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 52.54,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "dc21f11bc693abc7"
+    },
+    {
+      "request_id": "req-8-25",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 417.85,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "209b43b00b2415b7"
+    },
+    {
+      "request_id": "req-8-26",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 422.88,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "03d0dca7fdf87e92"
+    },
+    {
+      "request_id": "req-8-27",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 225.38,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "bbbb8aec60e5c700"
+    },
+    {
+      "request_id": "req-8-28",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 440.47,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "97034f61d57e6653"
+    },
+    {
+      "request_id": "req-8-29",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 427.27,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "1bbc3e7e6e8b601d"
+    },
+    {
+      "request_id": "req-8-30",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 81.79,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "69022330f1b64cab"
+    },
+    {
+      "request_id": "req-8-31",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 365.65,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "db74074eb2b9c976"
+    },
+    {
+      "request_id": "req-8-32",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 79.68,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "330902fdca8a0d2d"
+    },
+    {
+      "request_id": "req-8-33",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 180.73,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "e3b5f7afd903f254"
+    },
+    {
+      "request_id": "req-8-34",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 209.85,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "996798a63c52b831"
+    },
+    {
+      "request_id": "req-8-35",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 22.34,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "5cd5c88422b5f0f2"
+    },
+    {
+      "request_id": "req-8-36",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 180.55,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "f031179bff40d393"
+    },
+    {
+      "request_id": "req-8-37",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 286.33,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "86db47dac02014e7"
+    },
+    {
+      "request_id": "req-8-38",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 174.71,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "127d0f044b8ba997"
+    },
+    {
+      "request_id": "req-8-39",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 83.61,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "c4f7da754c4f1c66"
+    },
+    {
+      "request_id": "req-8-40",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 158.06,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "4cf8188b1bef1abf"
+    },
+    {
+      "request_id": "req-8-41",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 49.96,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "6d348bd1d08ed189"
+    },
+    {
+      "request_id": "req-8-42",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 308.48,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "702b1ac972e2c44a"
+    },
+    {
+      "request_id": "req-8-43",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 164.11,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "b45fe3e2b581faf8"
+    },
+    {
+      "request_id": "req-8-44",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 54.23,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "d1198a970ede697a"
+    },
+    {
+      "request_id": "req-8-45",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 16.57,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "fb1b7160082ddf90"
+    },
+    {
+      "request_id": "req-8-46",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 403.06,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "9a73068fe4287216"
+    },
+    {
+      "request_id": "req-8-47",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 110.64,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "a65408f38f7ba9ab"
+    },
+    {
+      "request_id": "req-8-48",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 50.93,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "b0beaf0a4f17f345"
+    },
+    {
+      "request_id": "req-8-49",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 348.85,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "d76e84b8cb9f76dc"
+    },
+    {
+      "request_id": "req-8-50",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 270.42,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "0254575f4135e064"
+    },
+    {
+      "request_id": "req-8-51",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 367.76,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "9301fbd99410f3c2"
+    },
+    {
+      "request_id": "req-8-52",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 303.67,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "bbbe48be121db9ad"
+    },
+    {
+      "request_id": "req-8-53",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 420.2,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "73f9ce6ce305d815"
+    },
+    {
+      "request_id": "req-8-54",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 160.05,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "1dc2a3bedae3f70b"
+    },
+    {
+      "request_id": "req-8-55",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 387.73,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "d158e1ddf5023cd5"
+    },
+    {
+      "request_id": "req-8-56",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 187.7,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "cef15b7abd13bf7f"
+    },
+    {
+      "request_id": "req-8-57",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 371.42,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "fd0c526a5593eb16"
+    },
+    {
+      "request_id": "req-8-58",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 172.57,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "21426ca9aae29e7a"
+    },
+    {
+      "request_id": "req-8-59",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 246.42,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "012bfe53842016de"
+    },
+    {
+      "request_id": "req-8-60",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 151.09,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "97384faedaa22369"
+    },
+    {
+      "request_id": "req-8-61",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 212.86,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "d49f10ff893771d0"
+    },
+    {
+      "request_id": "req-8-62",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 348.73,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "6f320d2d9599589d"
+    },
+    {
+      "request_id": "req-8-63",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 344.36,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "e853b6ec23214e60"
+    },
+    {
+      "request_id": "req-8-64",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 308.87,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "3433c56e50c2c1b2"
+    },
+    {
+      "request_id": "req-8-65",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 267.69,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "fa1226b3768933a7"
+    },
+    {
+      "request_id": "req-8-66",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 250.98,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "0470aeb7c25e0536"
+    },
+    {
+      "request_id": "req-8-67",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 217.59,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "9df3157c0af91eb8"
+    },
+    {
+      "request_id": "req-8-68",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 157.53,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "1edac717621166dc"
+    },
+    {
+      "request_id": "req-8-69",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 359.91,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "dddaa8db9e686172"
+    },
+    {
+      "request_id": "req-8-70",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 62.41,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "f630360aa649d54c"
+    },
+    {
+      "request_id": "req-8-71",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 255.86,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "594775cd0cd78e4e"
+    },
+    {
+      "request_id": "req-8-72",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 326.95,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "db33f86fa9be509c"
+    },
+    {
+      "request_id": "req-8-73",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 31.69,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "7039843f3047642f"
+    },
+    {
+      "request_id": "req-8-74",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 255.1,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "5280f8f3a3adc074"
+    },
+    {
+      "request_id": "req-8-75",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 430.56,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "d40bad4703b7d772"
+    },
+    {
+      "request_id": "req-8-76",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 440.47,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "27b3ef10e778487d"
+    },
+    {
+      "request_id": "req-8-77",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 209.85,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "14db023027046e0a"
+    },
+    {
+      "request_id": "req-8-78",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 314.23,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "64879676eada7fdd"
+    },
+    {
+      "request_id": "req-8-79",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 7.09,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "8ffc619b3146cb95"
+    },
+    {
+      "request_id": "req-8-80",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 396.92,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "daa71ccb4f1ba14f"
+    },
+    {
+      "request_id": "req-8-81",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 14.83,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "172fea1cdf1d6b49"
+    },
+    {
+      "request_id": "req-8-82",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 414.52,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "beb5dd519fd5a54b"
+    },
+    {
+      "request_id": "req-8-83",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 402.3,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "813e4d4b0a838440"
+    },
+    {
+      "request_id": "req-8-84",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 59.6,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "be39e287108e3ce3"
+    },
+    {
+      "request_id": "req-8-85",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 308.71,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "4381aa7b99b47f94"
+    },
+    {
+      "request_id": "req-8-86",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 280.56,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "7cf0f1f60b3b83a9"
+    },
+    {
+      "request_id": "req-8-87",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 12.65,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "8638b244fe4c70e0"
+    },
+    {
+      "request_id": "req-8-88",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 218.79,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "aefd70ebed7a83bc"
+    },
+    {
+      "request_id": "req-8-89",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 70.23,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "fbe1af11e0f5c6ab"
+    },
+    {
+      "request_id": "req-8-90",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 10.31,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "6685f801d755d2a6"
+    },
+    {
+      "request_id": "req-8-91",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 299.6,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "6e1568da40d221c4"
+    },
+    {
+      "request_id": "req-8-92",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 6.85,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "3fdd49b09b023928"
+    },
+    {
+      "request_id": "req-8-93",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 193.74,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "b7f7b6631bd61da4"
+    },
+    {
+      "request_id": "req-8-94",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 226.71,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "8820c0eb7d6910a9"
+    },
+    {
+      "request_id": "req-8-95",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 285.02,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "656ba0c2843f7ebd"
+    },
+    {
+      "request_id": "req-8-96",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 424.91,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "f5a55341ac5c48a6"
+    },
+    {
+      "request_id": "req-8-97",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 360.97,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "f8046b0630a3fcbd"
+    },
+    {
+      "request_id": "req-8-98",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 189.6,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "a0cdd00b04eb9ec6"
+    },
+    {
+      "request_id": "req-8-99",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 376.09,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "4c6db8298a64260d"
+    },
+    {
+      "request_id": "req-8-100",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 112.26,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "10a586a2821fd0bc"
+    },
+    {
+      "request_id": "req-8-101",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 100.06,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "60ff9c9718ea0f9b"
+    },
+    {
+      "request_id": "req-8-102",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 25.48,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "cf93706710a25956"
+    },
+    {
+      "request_id": "req-8-103",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 145.2,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "29e34dc656565cae"
+    },
+    {
+      "request_id": "req-8-104",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 148.94,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "27914de500836815"
+    },
+    {
+      "request_id": "req-8-105",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 98.83,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "87c4e5b4772a72ab"
+    },
+    {
+      "request_id": "req-8-106",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 118.36,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "eb49da445a46f6ce"
+    },
+    {
+      "request_id": "req-8-107",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 347.34,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "f280ef76d51e1b4f"
+    },
+    {
+      "request_id": "req-8-108",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 419.32,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "cc2b369e2ef484a6"
+    },
+    {
+      "request_id": "req-8-109",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 417.34,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "5cf5b0af7db96b40"
+    },
+    {
+      "request_id": "req-8-110",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 246.81,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "5df0223d1266cfb7"
+    },
+    {
+      "request_id": "req-8-111",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 119.89,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "ce5d8e7fb21c3f75"
+    },
+    {
+      "request_id": "req-8-112",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 78.02,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "d1a0a20730468220"
+    },
+    {
+      "request_id": "req-8-113",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 240.28,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "6225f8aefd784f4b"
+    },
+    {
+      "request_id": "req-8-114",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 396.97,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "7515a46f64a46fbe"
+    },
+    {
+      "request_id": "req-8-115",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 58.09,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "c66d6e981adf093c"
+    },
+    {
+      "request_id": "req-8-116",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 333.83,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "ba31cb3656df7f41"
+    },
+    {
+      "request_id": "req-8-117",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 386.12,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "4e89499aef6a2178"
+    },
+    {
+      "request_id": "req-8-118",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 434.22,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "bd60824e7ed053a0"
+    },
+    {
+      "request_id": "req-8-119",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 135.99,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "f338bf59a5f632e9"
+    },
+    {
+      "request_id": "req-8-120",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 313.25,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "e14533c6125314ed"
+    },
+    {
+      "request_id": "req-8-121",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 405.41,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "fe424bf805aae3e5"
+    },
+    {
+      "request_id": "req-8-122",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 367.95,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "b5f8542e73c02c7c"
+    },
+    {
+      "request_id": "req-8-123",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 365.99,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "978b3eb6ac724e95"
+    },
+    {
+      "request_id": "req-8-124",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 290.56,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "8fbbdbb004d3d112"
+    },
+    {
+      "request_id": "req-8-125",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 55.02,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "12e2ece2c7826e8b"
+    },
+    {
+      "request_id": "req-8-126",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 54.07,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "7e7b269d67b0d701"
+    },
+    {
+      "request_id": "req-8-127",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 249.04,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "31d065f37594af52"
+    },
+    {
+      "request_id": "req-8-128",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 175.79,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "b3084c540479783a"
+    },
+    {
+      "request_id": "req-8-129",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 348.1,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "7bade399338ddc08"
+    },
+    {
+      "request_id": "req-8-130",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 43.49,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "f89d6bb00e966587"
+    },
+    {
+      "request_id": "req-8-131",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 367.71,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "708d0d9587e3f538"
+    },
+    {
+      "request_id": "req-8-132",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 266.34,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "30705985805ef7e2"
+    },
+    {
+      "request_id": "req-8-133",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 104.88,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "58be944d7991a525"
+    },
+    {
+      "request_id": "req-8-134",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 118.73,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "3320209c5b63a6b8"
+    },
+    {
+      "request_id": "req-8-135",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 342.88,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "9f1e7cd4c0f032b9"
+    },
+    {
+      "request_id": "req-8-136",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 202.66,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "91ff7dff76c20b63"
+    },
+    {
+      "request_id": "req-8-137",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 97.19,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "23d477ea0c64fada"
+    },
+    {
+      "request_id": "req-8-138",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 211.11,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "e572d9facfb49005"
+    },
+    {
+      "request_id": "req-8-139",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 44.25,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "8415e1c3f8a78893"
+    },
+    {
+      "request_id": "req-8-140",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 449.52,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "fa8f06f9314260b4"
+    },
+    {
+      "request_id": "req-8-141",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 235.72,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "4937a4709b513c31"
+    },
+    {
+      "request_id": "req-8-142",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 332.02,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "370fab7c8217a4ed"
+    },
+    {
+      "request_id": "req-8-143",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 369.22,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "ccac558840fbad10"
+    },
+    {
+      "request_id": "req-8-144",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 118.11,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "b99864ab3fea197b"
+    },
+    {
+      "request_id": "req-8-145",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 330.74,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "206d0338b36351c0"
+    },
+    {
+      "request_id": "req-8-146",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 317.77,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "a8e40b59a76c7f72"
+    },
+    {
+      "request_id": "req-8-147",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 50.66,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "9704a9a3dd7dc3c7"
+    },
+    {
+      "request_id": "req-8-148",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 176.43,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "1380d7e0aed127ed"
+    },
+    {
+      "request_id": "req-8-149",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 387.53,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "4a1ff646f620fa84"
+    },
+    {
+      "request_id": "req-8-150",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 412.62,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "1a4e6007493b3393"
+    },
+    {
+      "request_id": "req-8-151",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 317.85,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "12fb386ae441936e"
+    },
+    {
+      "request_id": "req-8-152",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 223.13,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "d558c1c14c260018"
+    },
+    {
+      "request_id": "req-8-153",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 180.06,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "2aec4cc51db7a2e0"
+    },
+    {
+      "request_id": "req-8-154",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 135.13,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "eef32ec30c6438d6"
+    },
+    {
+      "request_id": "req-8-155",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 145.99,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "c7d5668dbe9df0a3"
+    },
+    {
+      "request_id": "req-8-156",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 328.16,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "b8dd826ea69c4542"
+    },
+    {
+      "request_id": "req-8-157",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 28.86,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "a1189b929f157d86"
+    },
+    {
+      "request_id": "req-8-158",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 18.54,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "fa17edbca0db0631"
+    },
+    {
+      "request_id": "req-8-159",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 78.45,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "159bfe266ea0761f"
+    },
+    {
+      "request_id": "req-8-160",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 242.49,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "90f927477d3fa071"
+    },
+    {
+      "request_id": "req-8-161",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 403.78,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "7f50048ee47ef33e"
+    },
+    {
+      "request_id": "req-8-162",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 27.88,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "77b6addf6a67aa28"
+    },
+    {
+      "request_id": "req-8-163",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 61.48,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "7f922d3beb2d0927"
+    },
+    {
+      "request_id": "req-8-164",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 231.34,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "35837293f392d617"
+    },
+    {
+      "request_id": "req-8-165",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 367.7,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "4e683d0249479e05"
+    },
+    {
+      "request_id": "req-8-166",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 258.64,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "35dcb5d3859e56ea"
+    },
+    {
+      "request_id": "req-8-167",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 235.64,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "44bd4ec097d517dc"
+    },
+    {
+      "request_id": "req-8-168",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 247.76,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "24b0a4b032f68b2b"
+    },
+    {
+      "request_id": "req-8-169",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 391.42,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "0aa09a76e49f9133"
+    },
+    {
+      "request_id": "req-8-170",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 370.01,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "4774a8d532564d9e"
+    },
+    {
+      "request_id": "req-8-171",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 97.25,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "4716829fad6aaaf0"
+    },
+    {
+      "request_id": "req-8-172",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 104.23,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "34494d937a0e9071"
+    },
+    {
+      "request_id": "req-8-173",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 32.31,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "73ff27abe0ebd26e"
+    },
+    {
+      "request_id": "req-8-174",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 119.53,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "dee567f4510f9c98"
+    },
+    {
+      "request_id": "req-8-175",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 102.1,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "145fea18d8935d82"
+    },
+    {
+      "request_id": "req-8-176",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 30.92,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "223ab9d24b1b108d"
+    },
+    {
+      "request_id": "req-8-177",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 387.37,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "6c9f84cdf98929c9"
+    },
+    {
+      "request_id": "req-8-178",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 406.78,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "7424ae927ffe1d31"
+    },
+    {
+      "request_id": "req-8-179",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 393.72,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "f4ca0b6ef6cd043d"
+    },
+    {
+      "request_id": "req-8-180",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 191.32,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "45f2fe764f1d2165"
+    },
+    {
+      "request_id": "req-8-181",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 325.2,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "d1493498e32a383c"
+    },
+    {
+      "request_id": "req-8-182",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 173.28,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "d68acc2ecc5108e2"
+    },
+    {
+      "request_id": "req-8-183",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 423.88,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "b13afb7393a474cc"
+    },
+    {
+      "request_id": "req-8-184",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 27.81,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "89cc0de26d4261d0"
+    },
+    {
+      "request_id": "req-8-185",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 44.25,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "c8700a6a762b740f"
+    },
+    {
+      "request_id": "req-8-186",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 162.2,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "ec42f648391e5208"
+    },
+    {
+      "request_id": "req-8-187",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 333.5,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "09e418652a52bd36"
+    },
+    {
+      "request_id": "req-8-188",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 13.0,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "4fbb8e93af55630d"
+    },
+    {
+      "request_id": "req-8-189",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 364.19,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "333f257676e8a7fb"
+    },
+    {
+      "request_id": "req-8-190",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 210.42,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "c3075f276670dfc9"
+    },
+    {
+      "request_id": "req-8-191",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 424.76,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "64908ee97f94a4cf"
+    },
+    {
+      "request_id": "req-8-192",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 354.17,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "421dea68b9a52ea5"
+    },
+    {
+      "request_id": "req-8-193",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 381.41,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "865637b94d332bdd"
+    },
+    {
+      "request_id": "req-8-194",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 116.83,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "28424e6843a7db64"
+    },
+    {
+      "request_id": "req-8-195",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 114.14,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "7a323eb8f0bfc156"
+    },
+    {
+      "request_id": "req-8-196",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 62.14,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "e4e08d48b05845d9"
+    },
+    {
+      "request_id": "req-8-197",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 431.41,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "7bc9c1de57b615d9"
+    },
+    {
+      "request_id": "req-8-198",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 151.56,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "92fee3e826339a12"
+    },
+    {
+      "request_id": "req-8-199",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 13.72,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "c4d9c3ab496847e7"
+    },
+    {
+      "request_id": "req-8-200",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 150.06,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "75e80ca66c419ce8"
+    },
+    {
+      "request_id": "req-8-201",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 433.1,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "7381afebacfc25f2"
+    },
+    {
+      "request_id": "req-8-202",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 342.14,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "9c0617ad11c8066c"
+    },
+    {
+      "request_id": "req-8-203",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 10.42,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "d527d374753eca4a"
+    },
+    {
+      "request_id": "req-8-204",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 106.33,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "423c4355bf1e50af"
+    },
+    {
+      "request_id": "req-8-205",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 259.09,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "21c175c7e620180e"
+    },
+    {
+      "request_id": "req-8-206",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 215.38,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "b45e9f837b231b7f"
+    },
+    {
+      "request_id": "req-8-207",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 152.39,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "0200e5ae2f611134"
+    },
+    {
+      "request_id": "req-8-208",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 376.79,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "e6017ef102c4c1db"
+    },
+    {
+      "request_id": "req-8-209",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 188.81,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "c6a493d30ff7b732"
+    },
+    {
+      "request_id": "req-8-210",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 214.46,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "5ef7ac4df76aaaec"
+    },
+    {
+      "request_id": "req-8-211",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 438.26,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "abd877d0eb29cc9e"
+    },
+    {
+      "request_id": "req-8-212",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 308.8,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "aba52c8464451875"
+    },
+    {
+      "request_id": "req-8-213",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 203.91,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "c9816985ab736186"
+    },
+    {
+      "request_id": "req-8-214",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 352.49,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "9cf38fbf9e86295a"
+    },
+    {
+      "request_id": "req-8-215",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 384.78,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "3188784ce376006e"
+    },
+    {
+      "request_id": "req-8-216",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 257.79,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "be192ec17f29da81"
+    },
+    {
+      "request_id": "req-8-217",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 195.76,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "b79481cdba3cd45c"
+    },
+    {
+      "request_id": "req-8-218",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 332.03,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "ee431d722dce72ef"
+    },
+    {
+      "request_id": "req-8-219",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 75.91,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "641da9e88de7dbb5"
+    },
+    {
+      "request_id": "req-8-220",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 216.95,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "f45b4485675bbf26"
+    },
+    {
+      "request_id": "req-8-221",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 424.06,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "0eeeffca58db1b9f"
+    },
+    {
+      "request_id": "req-8-222",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 382.0,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "c501fd34645e6854"
+    },
+    {
+      "request_id": "req-8-223",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 389.53,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "7af0dfea2b77ac7a"
+    },
+    {
+      "request_id": "req-8-224",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 18.74,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "bcb086685082f0ec"
+    },
+    {
+      "request_id": "req-8-225",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 445.6,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "8ccedebd162d56a5"
+    },
+    {
+      "request_id": "req-8-226",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 107.36,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "f7c82088b77cff85"
+    },
+    {
+      "request_id": "req-8-227",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 385.89,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "f3f2da49737b0843"
+    },
+    {
+      "request_id": "req-8-228",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 327.46,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "12b884d84e9bbbf6"
+    },
+    {
+      "request_id": "req-8-229",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 386.28,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "d1bb9b952b49850c"
+    },
+    {
+      "request_id": "req-8-230",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 385.61,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "7f764f58fe20f344"
+    },
+    {
+      "request_id": "req-8-231",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 192.0,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "a9fc4690541cca02"
+    },
+    {
+      "request_id": "req-8-232",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 5.19,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "493ee1632b534033"
+    },
+    {
+      "request_id": "req-8-233",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 390.04,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "df604c444bb50fcd"
+    },
+    {
+      "request_id": "req-8-234",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 24.44,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "22329844d29c8732"
+    },
+    {
+      "request_id": "req-8-235",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 417.16,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "126ffbf30a4d8356"
+    },
+    {
+      "request_id": "req-8-236",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 11.19,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "7f428c9f34930610"
+    },
+    {
+      "request_id": "req-8-237",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 383.66,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "e583eb3bbcd30e58"
+    },
+    {
+      "request_id": "req-8-238",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 131.22,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "d23400051991b585"
+    },
+    {
+      "request_id": "req-8-239",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 427.43,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "7c4621708a2ac529"
+    },
+    {
+      "request_id": "req-8-240",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 103.18,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "02c90e5eb0bf57b9"
+    },
+    {
+      "request_id": "req-8-241",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 43.32,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "8f8ebfb73eea1104"
+    },
+    {
+      "request_id": "req-8-242",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 313.03,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "17fb66bf658ba113"
+    },
+    {
+      "request_id": "req-8-243",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 330.83,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "c4a80388a3f7e9b4"
+    },
+    {
+      "request_id": "req-8-244",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 249.66,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "6b0f72c1b29a1929"
+    },
+    {
+      "request_id": "req-8-245",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 83.9,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "d257afbf67471e36"
+    },
+    {
+      "request_id": "req-8-246",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 362.98,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "a7fdcc8873c032d9"
+    },
+    {
+      "request_id": "req-8-247",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 268.2,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "a5e138ab64810e37"
+    },
+    {
+      "request_id": "req-8-248",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 228.53,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "24e6a5b941dd5660"
+    },
+    {
+      "request_id": "req-8-249",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 221.79,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "b4c081afd7a21e0a"
+    },
+    {
+      "request_id": "req-8-250",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 281.43,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "2835e07fe3487332"
+    },
+    {
+      "request_id": "req-8-251",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 138.23,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "6297d0712f30607f"
+    },
+    {
+      "request_id": "req-8-252",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 408.42,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "4cff0e8a850d7fc1"
+    },
+    {
+      "request_id": "req-8-253",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 126.71,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "69ea90547d719006"
+    },
+    {
+      "request_id": "req-8-254",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 314.09,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "16884d7651a085ab"
+    },
+    {
+      "request_id": "req-8-255",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 61.48,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "df5f924fa5a7f733"
+    },
+    {
+      "request_id": "req-8-256",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 202.6,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "86c656afa76ae920"
+    },
+    {
+      "request_id": "req-8-257",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 90.55,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "6bb7c9d94a02faae"
+    },
+    {
+      "request_id": "req-8-258",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 205.11,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "0af650708a0c171e"
+    },
+    {
+      "request_id": "req-8-259",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 363.98,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "9f8fcf0446d9d789"
+    },
+    {
+      "request_id": "req-8-260",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 293.32,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "015d3cdc092abba3"
+    },
+    {
+      "request_id": "req-8-261",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 174.12,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "3c1599a9b568af77"
+    },
+    {
+      "request_id": "req-8-262",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 418.66,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "4196542265ee3c27"
+    },
+    {
+      "request_id": "req-8-263",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 101.88,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "147a7cc3edcc4e07"
+    },
+    {
+      "request_id": "req-8-264",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 227.8,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "b769c48afa3153cc"
+    },
+    {
+      "request_id": "req-8-265",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 168.95,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "c6f57ae535a1e427"
+    },
+    {
+      "request_id": "req-8-266",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 30.25,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "a325d313d90065aa"
+    },
+    {
+      "request_id": "req-8-267",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 200.61,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "994f7e1f799b4402"
+    },
+    {
+      "request_id": "req-8-268",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 20.94,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "83c1bffd5a96d4db"
+    },
+    {
+      "request_id": "req-8-269",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 357.49,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "19f08313eb723589"
+    },
+    {
+      "request_id": "req-8-270",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 146.12,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "15c7946ef215d46c"
+    },
+    {
+      "request_id": "req-8-271",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 125.29,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "6be785b08208fb65"
+    },
+    {
+      "request_id": "req-8-272",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 59.91,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "bf3541b74f0b7989"
+    },
+    {
+      "request_id": "req-8-273",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 311.63,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "2b0a80c7063dc3cb"
+    },
+    {
+      "request_id": "req-8-274",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 359.26,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "462c8e48620b14f0"
+    },
+    {
+      "request_id": "req-8-275",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 174.26,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "0c54c8fa79f9d515"
+    },
+    {
+      "request_id": "req-8-276",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 247.43,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "806b54346e8678ea"
+    },
+    {
+      "request_id": "req-8-277",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 362.1,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "3354a2b1582123db"
+    },
+    {
+      "request_id": "req-8-278",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 284.6,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "13bb95b31a1410c6"
+    },
+    {
+      "request_id": "req-8-279",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 21.19,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "c2243dc30086a2cb"
+    },
+    {
+      "request_id": "req-8-280",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 83.7,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "d7b510c9324a314d"
+    },
+    {
+      "request_id": "req-8-281",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 206.41,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "60f517ae97d5beab"
+    },
+    {
+      "request_id": "req-8-282",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 449.56,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "ebb70b6661cc1d11"
+    },
+    {
+      "request_id": "req-8-283",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 132.33,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "5cff58db177ed8dd"
+    },
+    {
+      "request_id": "req-8-284",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 92.42,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "8774fc83a4379c34"
+    },
+    {
+      "request_id": "req-8-285",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 379.69,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "fe21b4d4635fe7d7"
+    },
+    {
+      "request_id": "req-8-286",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 11.23,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "770205353972122b"
+    },
+    {
+      "request_id": "req-8-287",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 423.54,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "e4ef205233253d72"
+    },
+    {
+      "request_id": "req-8-288",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 73.02,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "294eddd0f026f140"
+    },
+    {
+      "request_id": "req-8-289",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 412.06,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "e485f8805fbeb1cf"
+    },
+    {
+      "request_id": "req-8-290",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 35.99,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "c82db895626f1b90"
+    },
+    {
+      "request_id": "req-8-291",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 298.67,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "d5b6ecf02e3eca05"
+    },
+    {
+      "request_id": "req-8-292",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 447.44,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "362504a4857c6972"
+    },
+    {
+      "request_id": "req-8-293",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 290.07,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "088c9fb84f35efc3"
+    },
+    {
+      "request_id": "req-8-294",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 13.69,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "845ee73d55b0dca2"
+    },
+    {
+      "request_id": "req-8-295",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 19.07,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "f5af0f4f781c36fc"
+    },
+    {
+      "request_id": "req-8-296",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 359.29,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "13738043bc26be71"
+    },
+    {
+      "request_id": "req-8-297",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 266.02,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "0faaca04d8896af2"
+    },
+    {
+      "request_id": "req-8-298",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 331.44,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "11701b4b88cdfdda"
+    },
+    {
+      "request_id": "req-8-299",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 344.99,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "d104b7a1353bf268"
+    },
+    {
+      "request_id": "req-8-300",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 433.09,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "21491f5ac9cabb0f"
+    },
+    {
+      "request_id": "req-8-301",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 387.21,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "804981d4837a52de"
+    },
+    {
+      "request_id": "req-8-302",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 70.72,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "03ebe09a7b83144e"
+    },
+    {
+      "request_id": "req-8-303",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 28.58,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "70b152a4634e07df"
+    },
+    {
+      "request_id": "req-8-304",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 59.02,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "380f24d362c44e83"
+    },
+    {
+      "request_id": "req-8-305",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 80.19,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "96b466b5a6527487"
+    },
+    {
+      "request_id": "req-8-306",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 411.71,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "90ca63095055a5ab"
+    },
+    {
+      "request_id": "req-8-307",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 170.02,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "96d5a51d97980618"
+    },
+    {
+      "request_id": "req-8-308",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 168.98,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "4ba3b3ab463d2f3b"
+    },
+    {
+      "request_id": "req-8-309",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 31.01,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "c2bc19d7bed962ab"
+    },
+    {
+      "request_id": "req-8-310",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 54.84,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "660c5ed7995b3515"
+    },
+    {
+      "request_id": "req-8-311",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 372.1,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "f9f413e8d7d3dca3"
+    },
+    {
+      "request_id": "req-8-312",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 232.4,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "d57536b6d6191ead"
+    },
+    {
+      "request_id": "req-8-313",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 62.68,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "5923ff2fbdb28988"
+    },
+    {
+      "request_id": "req-8-314",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 439.72,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "ee90dde4e8344e28"
+    },
+    {
+      "request_id": "req-8-315",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 171.76,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "2b9b934b0fedaa2b"
+    },
+    {
+      "request_id": "req-8-316",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 212.01,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "e5b8fdde54703e4f"
+    },
+    {
+      "request_id": "req-8-317",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 121.19,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "2153041e107c4816"
+    },
+    {
+      "request_id": "req-8-318",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 44.8,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "7ff1c8a98b13e1db"
+    },
+    {
+      "request_id": "req-8-319",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 389.13,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "edfcfc22387c2f01"
+    },
+    {
+      "request_id": "req-8-320",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 145.65,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "1847bf5ee3929f0c"
+    },
+    {
+      "request_id": "req-8-321",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 167.23,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "58ee6ce2692bbd7a"
+    },
+    {
+      "request_id": "req-8-322",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 385.94,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "6e483f93e751d537"
+    },
+    {
+      "request_id": "req-8-323",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 163.57,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "0d5fcee8dd7540dd"
+    },
+    {
+      "request_id": "req-8-324",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 231.33,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "f99688c5d442ff48"
+    },
+    {
+      "request_id": "req-8-325",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 188.51,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "9d5eaf0dc2b5a2d1"
+    },
+    {
+      "request_id": "req-8-326",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 294.39,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "6485bb85cd6dd483"
+    },
+    {
+      "request_id": "req-8-327",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 224.99,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "4cafd4d92dba7c2c"
+    },
+    {
+      "request_id": "req-8-328",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 74.07,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "6759d218a19a356c"
+    },
+    {
+      "request_id": "req-8-329",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 177.32,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "e0556e10b215903b"
+    },
+    {
+      "request_id": "req-8-330",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 341.01,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "b00a1c27ea5b3be4"
+    },
+    {
+      "request_id": "req-8-331",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 62.16,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "ddf0d9754ee4dc46"
+    },
+    {
+      "request_id": "req-8-332",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 190.55,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "b9f282030e040948"
+    },
+    {
+      "request_id": "req-8-333",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 202.2,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "e2ca25c1adfb5315"
+    },
+    {
+      "request_id": "req-8-334",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 259.67,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "6112496c0d87fbe4"
+    },
+    {
+      "request_id": "req-8-335",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 417.77,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "b9beb5de5b83a5ad"
+    },
+    {
+      "request_id": "req-8-336",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 117.53,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "1722b4915b3e73ee"
+    },
+    {
+      "request_id": "req-8-337",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 58.7,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "3a4c6e5b6a3f0da5"
+    },
+    {
+      "request_id": "req-8-338",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 399.07,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "2cd8a808d96198eb"
+    },
+    {
+      "request_id": "req-8-339",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 380.88,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "056714b0890bce45"
+    },
+    {
+      "request_id": "req-8-340",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 160.58,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "32eb3589fd200fed"
+    },
+    {
+      "request_id": "req-8-341",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 245.32,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "5f7cb73d23aa5ff0"
+    },
+    {
+      "request_id": "req-8-342",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 231.14,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "03d60db3f68f5cdd"
+    },
+    {
+      "request_id": "req-8-343",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 205.02,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "4e68fabfb303fd99"
+    },
+    {
+      "request_id": "req-8-344",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 363.16,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "eef463462c77366f"
+    },
+    {
+      "request_id": "req-8-345",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 408.4,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "b50b4a58511a3371"
+    },
+    {
+      "request_id": "req-8-346",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 206.25,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "70d34e0f3e7dac28"
+    },
+    {
+      "request_id": "req-8-347",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 249.93,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "2209c70b0bd0507a"
+    },
+    {
+      "request_id": "req-8-348",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 75.59,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "634ff8ade0d92a26"
+    },
+    {
+      "request_id": "req-8-349",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 152.64,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "ee523a729eb64230"
+    },
+    {
+      "request_id": "req-8-350",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 205.3,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "489af717fc6e637f"
+    },
+    {
+      "request_id": "req-8-351",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 337.77,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "7b55720334daa6e5"
+    },
+    {
+      "request_id": "req-8-352",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 33.34,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "b146aaee618e56a7"
+    },
+    {
+      "request_id": "req-8-353",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 235.25,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "42886c85ef83e14a"
+    },
+    {
+      "request_id": "req-8-354",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 238.36,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "380c4ab950f33e85"
+    },
+    {
+      "request_id": "req-8-355",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 8.24,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "7e77683681c21977"
+    },
+    {
+      "request_id": "req-8-356",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 252.08,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "b0e21439e0418a45"
+    },
+    {
+      "request_id": "req-8-357",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 291.87,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "d25cfbacc99732d0"
+    },
+    {
+      "request_id": "req-8-358",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 143.0,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "04457d336a12e85d"
+    },
+    {
+      "request_id": "req-8-359",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 57.78,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "06f93824d611c954"
+    },
+    {
+      "request_id": "req-8-360",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 64.43,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "a3888cd9cd3ef603"
+    },
+    {
+      "request_id": "req-8-361",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 137.14,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "1c283f3efbbacd7a"
+    },
+    {
+      "request_id": "req-8-362",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 376.39,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "09e940fd0d5b3ea2"
+    },
+    {
+      "request_id": "req-8-363",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 409.56,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "f7cc5c50ef55af95"
+    },
+    {
+      "request_id": "req-8-364",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 197.67,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "1fef85fa0dc788da"
+    },
+    {
+      "request_id": "req-8-365",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 183.2,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "65a23be69cac9241"
+    },
+    {
+      "request_id": "req-8-366",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 257.43,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "31b6142a0dab77f3"
+    },
+    {
+      "request_id": "req-8-367",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 229.4,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "ac3a8bc9a6cfb5db"
+    },
+    {
+      "request_id": "req-8-368",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 87.96,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "2630559b39293eab"
+    },
+    {
+      "request_id": "req-8-369",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 242.86,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "0ce2ad1c5b6825b3"
+    },
+    {
+      "request_id": "req-8-370",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 29.03,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "5084c361ab5286ae"
+    },
+    {
+      "request_id": "req-8-371",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 81.34,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "c836fa32c68c606f"
+    },
+    {
+      "request_id": "req-8-372",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 63.98,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "bdb8fc5a04e1e52a"
+    },
+    {
+      "request_id": "req-8-373",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 306.52,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "af6486a94ef801b0"
+    },
+    {
+      "request_id": "req-8-374",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 360.0,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "62a58f87f8ddcf34"
+    },
+    {
+      "request_id": "req-8-375",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 189.66,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "b3a58b48b701d179"
+    },
+    {
+      "request_id": "req-8-376",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 179.81,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "b207302c76a23322"
+    },
+    {
+      "request_id": "req-8-377",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 341.23,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "f2970155513f64ae"
+    },
+    {
+      "request_id": "req-8-378",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 343.47,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "c5f090eb66da905b"
+    },
+    {
+      "request_id": "req-8-379",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 191.42,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "16d1b961f087ed1d"
+    },
+    {
+      "request_id": "req-8-380",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 373.83,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "18a11f521457f6d4"
+    },
+    {
+      "request_id": "req-8-381",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 125.38,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "608669e7044d0468"
+    },
+    {
+      "request_id": "req-8-382",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 300.71,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "c8015fa57b7ca591"
+    },
+    {
+      "request_id": "req-8-383",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 248.81,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "f482136e6f5e06ae"
+    },
+    {
+      "request_id": "req-8-384",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 60.48,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "fb54e07f273d0ed8"
+    },
+    {
+      "request_id": "req-8-385",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 396.34,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "0464de2bc1acd5af"
+    },
+    {
+      "request_id": "req-8-386",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 129.06,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "898bc7c4c666975f"
+    },
+    {
+      "request_id": "req-8-387",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 102.6,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "ad627a2b124bff8a"
+    },
+    {
+      "request_id": "req-8-388",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 362.88,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "c589df4bbefdfa42"
+    },
+    {
+      "request_id": "req-8-389",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 100.84,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "c7ed3a6eb1175c6a"
+    },
+    {
+      "request_id": "req-8-390",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 166.55,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "573497c9261e21bd"
+    },
+    {
+      "request_id": "req-8-391",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 388.26,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "230e0b8944ee2c59"
+    },
+    {
+      "request_id": "req-8-392",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 205.87,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "26e12da7d856c85f"
+    },
+    {
+      "request_id": "req-8-393",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 387.22,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "44c44fe989c527c1"
+    },
+    {
+      "request_id": "req-8-394",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 70.89,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "8b1307891807ca43"
+    },
+    {
+      "request_id": "req-8-395",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 5.11,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "e6a12075d1ad3c5f"
+    },
+    {
+      "request_id": "req-8-396",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 381.62,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "f916d9feb8a5c156"
+    },
+    {
+      "request_id": "req-8-397",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 203.92,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "a02df75e1bf9c9b8"
+    },
+    {
+      "request_id": "req-8-398",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 204.23,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "274e365bbfc80d2f"
+    },
+    {
+      "request_id": "req-8-399",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 227.15,
+      "status_code": 400,
+      "cache": "bypass",
+      "trace_id": "51ad3604fcdf9299"
+    },
+    {
+      "request_id": "req-8-400",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 109.58,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "08e00196500c7f99"
+    },
+    {
+      "request_id": "req-8-401",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 213.88,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "2d70dc5a85b9d807"
+    },
+    {
+      "request_id": "req-8-402",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 346.42,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "a9d1146ef9d2322e"
+    },
+    {
+      "request_id": "req-8-403",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 184.7,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "dd43da7a9200c53f"
+    },
+    {
+      "request_id": "req-8-404",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 204.56,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "ce9929cb5e411c7b"
+    },
+    {
+      "request_id": "req-8-405",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 346.36,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "691f80708359cda7"
+    },
+    {
+      "request_id": "req-8-406",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 87.54,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "9107b91c661d908c"
+    },
+    {
+      "request_id": "req-8-407",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 274.02,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "4464e4ce9795a5ee"
+    },
+    {
+      "request_id": "req-8-408",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 436.23,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "d9a25c1184985e0b"
+    },
+    {
+      "request_id": "req-8-409",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 284.88,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "2d23d9786b1c9875"
+    },
+    {
+      "request_id": "req-8-410",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 61.93,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "774afbd9b3743449"
+    },
+    {
+      "request_id": "req-8-411",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 449.75,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "8f33b66cf874e876"
+    },
+    {
+      "request_id": "req-8-412",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 113.95,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "87d9bba0d1771db6"
+    },
+    {
+      "request_id": "req-8-413",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 116.58,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "6aae49b7ac01f224"
+    },
+    {
+      "request_id": "req-8-414",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 102.35,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "bc271866945b9e0d"
+    },
+    {
+      "request_id": "req-8-415",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 367.71,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "a755b72f1009c29d"
+    },
+    {
+      "request_id": "req-8-416",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 404.5,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "ece832af27a75f3f"
+    },
+    {
+      "request_id": "req-8-417",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 238.92,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "419570202716ecef"
+    },
+    {
+      "request_id": "req-8-418",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 222.16,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "29b03c487d84c010"
+    },
+    {
+      "request_id": "req-8-419",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 400.25,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "8a4668366aeef9e9"
+    },
+    {
+      "request_id": "req-8-420",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 98.86,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "46817e15f57d2518"
+    },
+    {
+      "request_id": "req-8-421",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 15.4,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "37052c7fab2ccd5f"
+    },
+    {
+      "request_id": "req-8-422",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 338.25,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "ff6de7b49fbc8ef0"
+    },
+    {
+      "request_id": "req-8-423",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 222.63,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "f596e23f18f38773"
+    },
+    {
+      "request_id": "req-8-424",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 446.5,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "eee93a14dbb68970"
+    },
+    {
+      "request_id": "req-8-425",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 168.21,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "442ea639e3925983"
+    },
+    {
+      "request_id": "req-8-426",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 223.16,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "a2d2ce4183f28162"
+    },
+    {
+      "request_id": "req-8-427",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 56.2,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "82bd32fbb93759f8"
+    },
+    {
+      "request_id": "req-8-428",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 442.17,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "789d7ecb4adce48a"
+    },
+    {
+      "request_id": "req-8-429",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 86.25,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "9bd3fa3522105263"
+    },
+    {
+      "request_id": "req-8-430",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 60.92,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "ba301828f46fe73d"
+    },
+    {
+      "request_id": "req-8-431",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 269.1,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "5bd13449120a5298"
+    },
+    {
+      "request_id": "req-8-432",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 230.81,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "c207b1035d8cb797"
+    },
+    {
+      "request_id": "req-8-433",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 152.07,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "f8eb4ccdc8bd505c"
+    },
+    {
+      "request_id": "req-8-434",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 314.33,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "b7b923c8d4060390"
+    },
+    {
+      "request_id": "req-8-435",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 302.99,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "4a728fafcb5ee81c"
+    },
+    {
+      "request_id": "req-8-436",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 249.92,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "be572305696b7cfb"
+    },
+    {
+      "request_id": "req-8-437",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 345.72,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "5762c0f94a646bf5"
+    },
+    {
+      "request_id": "req-8-438",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 321.81,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "f773534dbd7bd6fc"
+    },
+    {
+      "request_id": "req-8-439",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 377.68,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "f9352ec985be32fd"
+    },
+    {
+      "request_id": "req-8-440",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 195.18,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "c836dffa791d1b0f"
+    },
+    {
+      "request_id": "req-8-441",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 354.75,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "3e48d600aea1803e"
+    },
+    {
+      "request_id": "req-8-442",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 44.63,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "f79226a0b731925a"
+    },
+    {
+      "request_id": "req-8-443",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 166.02,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "ddcd3909d5939468"
+    },
+    {
+      "request_id": "req-8-444",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 202.04,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "58a599ab023e3d16"
+    },
+    {
+      "request_id": "req-8-445",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 128.36,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "de0ee3014180b1b1"
+    },
+    {
+      "request_id": "req-8-446",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 22.19,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "8c529411611af85e"
+    },
+    {
+      "request_id": "req-8-447",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 13.97,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "f0e564fcf46709b6"
+    },
+    {
+      "request_id": "req-8-448",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 296.51,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "85fe1f2fcf9e054e"
+    },
+    {
+      "request_id": "req-8-449",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 286.52,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "df4d08db091ab08b"
+    },
+    {
+      "request_id": "req-8-450",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 379.72,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "348f1e1230bccb21"
+    },
+    {
+      "request_id": "req-8-451",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 123.24,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "26c78b44a03835d7"
+    },
+    {
+      "request_id": "req-8-452",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 38.65,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "ca0b9cb1c33506c0"
+    },
+    {
+      "request_id": "req-8-453",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 297.24,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "b7549bc53bd4706f"
+    },
+    {
+      "request_id": "req-8-454",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 357.76,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "766ba397f423f28f"
+    },
+    {
+      "request_id": "req-8-455",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 264.65,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "5d4440ccc7c34a38"
+    },
+    {
+      "request_id": "req-8-456",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 51.63,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "47b7129409bfaafd"
+    },
+    {
+      "request_id": "req-8-457",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 287.48,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "2b00016cef18591c"
+    },
+    {
+      "request_id": "req-8-458",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 344.95,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "8573cce91ab099aa"
+    },
+    {
+      "request_id": "req-8-459",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 388.94,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "938c40f3bd865937"
+    },
+    {
+      "request_id": "req-8-460",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 325.03,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "b533083a11e27796"
+    },
+    {
+      "request_id": "req-8-461",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 188.57,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "2d219cdd5e3b53c3"
+    },
+    {
+      "request_id": "req-8-462",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 231.0,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "d7fb8afade5f7f48"
+    },
+    {
+      "request_id": "req-8-463",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 439.56,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "0909d70dc7d3c5e8"
+    },
+    {
+      "request_id": "req-8-464",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 246.22,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "ade6e1da8b8b554c"
+    },
+    {
+      "request_id": "req-8-465",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 433.98,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "3246d1d3d94817ff"
+    },
+    {
+      "request_id": "req-8-466",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 105.64,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "6889260d8ada72cb"
+    },
+    {
+      "request_id": "req-8-467",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 237.35,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "1e44aa3329207a59"
+    },
+    {
+      "request_id": "req-8-468",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 261.54,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "ecc354545485d842"
+    },
+    {
+      "request_id": "req-8-469",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 324.02,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "8abdfe3b5c6ba3f9"
+    },
+    {
+      "request_id": "req-8-470",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 200.36,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "cbe528a03b97428e"
+    },
+    {
+      "request_id": "req-8-471",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 26.93,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "c194ce9d88af279a"
+    },
+    {
+      "request_id": "req-8-472",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 191.08,
+      "status_code": 400,
+      "cache": "miss",
+      "trace_id": "8e9d616a1e93dbd0"
+    },
+    {
+      "request_id": "req-8-473",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 28.77,
+      "status_code": 204,
+      "cache": "bypass",
+      "trace_id": "bd7c75c806a393bf"
+    },
+    {
+      "request_id": "req-8-474",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 365.58,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "ade8ee943b5298cf"
+    },
+    {
+      "request_id": "req-8-475",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 131.24,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "d69c9f5d92278033"
+    },
+    {
+      "request_id": "req-8-476",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 254.93,
+      "status_code": 200,
+      "cache": "hit",
+      "trace_id": "1fb6a120becf8e4f"
+    },
+    {
+      "request_id": "req-8-477",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 449.3,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "8500344586ef571a"
+    },
+    {
+      "request_id": "req-8-478",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 8.9,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "679e5fa3e000b154"
+    },
+    {
+      "request_id": "req-8-479",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 129.38,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "df1874b2e4cabbeb"
+    },
+    {
+      "request_id": "req-8-480",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 343.95,
+      "status_code": 204,
+      "cache": "hit",
+      "trace_id": "7aeaacb690b8aba1"
+    },
+    {
+      "request_id": "req-8-481",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 389.86,
+      "status_code": 500,
+      "cache": "bypass",
+      "trace_id": "aeeed141a3642080"
+    },
+    {
+      "request_id": "req-8-482",
+      "path": "/api/reports",
+      "method": "GET",
+      "duration_ms": 166.54,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "19e637e543a2d1c4"
+    },
+    {
+      "request_id": "req-8-483",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 145.93,
+      "status_code": 500,
+      "cache": "miss",
+      "trace_id": "b0c641d73e3d84b1"
+    },
+    {
+      "request_id": "req-8-484",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 393.68,
+      "status_code": 201,
+      "cache": "miss",
+      "trace_id": "d6139132500d41f3"
+    },
+    {
+      "request_id": "req-8-485",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 89.45,
+      "status_code": 400,
+      "cache": "hit",
+      "trace_id": "bfdd29e9f4514114"
+    },
+    {
+      "request_id": "req-8-486",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 175.13,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "fae31c3d54a24b33"
+    },
+    {
+      "request_id": "req-8-487",
+      "path": "/health",
+      "method": "GET",
+      "duration_ms": 171.92,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "e285ebb5d1b91b8e"
+    },
+    {
+      "request_id": "req-8-488",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 231.26,
+      "status_code": 429,
+      "cache": "hit",
+      "trace_id": "cac3f5a72a3d9b2f"
+    },
+    {
+      "request_id": "req-8-489",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 132.65,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "835a2114822ce21b"
+    },
+    {
+      "request_id": "req-8-490",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 84.37,
+      "status_code": 500,
+      "cache": "hit",
+      "trace_id": "dad34022a6b430fa"
+    },
+    {
+      "request_id": "req-8-491",
+      "path": "/health",
+      "method": "POST",
+      "duration_ms": 18.82,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "6ec594f6b7fa9883"
+    },
+    {
+      "request_id": "req-8-492",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 320.96,
+      "status_code": 200,
+      "cache": "miss",
+      "trace_id": "b8954c5ec01e69d0"
+    },
+    {
+      "request_id": "req-8-493",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 393.82,
+      "status_code": 429,
+      "cache": "miss",
+      "trace_id": "4bd2f1e7c0b72e14"
+    },
+    {
+      "request_id": "req-8-494",
+      "path": "/api/users/1",
+      "method": "GET",
+      "duration_ms": 415.89,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "277d8a9db1c952c4"
+    },
+    {
+      "request_id": "req-8-495",
+      "path": "/api/payments",
+      "method": "GET",
+      "duration_ms": 431.13,
+      "status_code": 201,
+      "cache": "bypass",
+      "trace_id": "a1e6afae988a6264"
+    },
+    {
+      "request_id": "req-8-496",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 415.37,
+      "status_code": 200,
+      "cache": "bypass",
+      "trace_id": "cba076be2aaae4fd"
+    },
+    {
+      "request_id": "req-8-497",
+      "path": "/api/users/1",
+      "method": "POST",
+      "duration_ms": 238.42,
+      "status_code": 429,
+      "cache": "bypass",
+      "trace_id": "49201603b5b90702"
+    },
+    {
+      "request_id": "req-8-498",
+      "path": "/api/payments",
+      "method": "POST",
+      "duration_ms": 442.59,
+      "status_code": 204,
+      "cache": "miss",
+      "trace_id": "80501075b70b7214"
+    },
+    {
+      "request_id": "req-8-499",
+      "path": "/api/reports",
+      "method": "POST",
+      "duration_ms": 130.34,
+      "status_code": 201,
+      "cache": "hit",
+      "trace_id": "dd287246d79b12d4"
+    }
+  ]
+}
